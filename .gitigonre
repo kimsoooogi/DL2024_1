@@ -1,5 +1,0 @@
-__pycache__/            # [cite: 2, 7, 12]
-.ipynb_checkpoints/     # [cite: 11]
-*.pyc
-.DS_Store
-/datasets/              # 데이터셋이 너무 크면 제외 권장
